@@ -22,6 +22,7 @@ nav{
     justify-content: space-between;
     padding : 2vw 10vw;
     z-index: 10;
+    background-color: #111;
     
 }
 
@@ -32,6 +33,7 @@ nav{
      padding: 1vh 0;
      position: relative;
      z-index: 10;
+     
      /* padding-bottom:20vh ; */
 
 }
@@ -98,6 +100,7 @@ nav button svg{
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    position: relative;
 }
 
 #page1 h1{
@@ -205,6 +208,582 @@ nav button svg{
 #page2{
     height: 100vh;
     width: 100%;
+    background-color: #111;
+    position: relative;
+    padding: 0vw 10.5vw;
+    display: flex;
+    align-items: center;
+    border-top: 1px solid #333;
+    justify-content: space-between;
+    padding-bottom:8vw ;
+}
+
+#page2-left{
+    height: 100%;
+    width: 40%;
+    /* background-color: #333; */
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-direction: column;
+    padding: 3vw 0;
+}
+
+#page2-left p{
+    font-size: 0.8vw;
+
+}
+
+#page2-left h5{
+    font-size: 1.1vw;
+    width: 75%;
+    font-weight: 400;
+    
+}
+#page2-right{
+    height: 100%;
+    width: 50%;
+    /* background-color: #333; */
+}
+
+.right-elem{
+    position: relative;
+    /* background-color: red; */
+    padding-top: 2vw ;
+    padding-bottom: 5vw;
+    border-bottom: 1px solid #333;
+}
+
+.right-elem h2{
+    font-size: 1.4vw;
+    font-weight: 400;
+}
+.right-elem img{
+    height: 7vw;
+    width: 7vw;
+    border-radius: 50%;
+    object-fit: cover;
+    position: absolute;
+    opacity: 0;
+    scale: 0;
+}
+
+#page3{
+    height: 100vh;
+    width: 100%;
+    background-color: #111;
+    position: relative;
+    background-image: url(https://lazarev.kiev.ua/la24/reel-cover.webp);
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.page3-center{
+    /* background-color: red; */
+    display: flex;
+    padding: 1vw;
+    align-items: center;
+    flex-direction: column;
+    
+}
+
+.page3-center .icon i{
+    background-color:#fff;
+    display: flex;
+    align-items: center;
+    justify-content:center ;
+    padding: 3.3vw;
+    border-radius: 50%;
+    font-size: 2.8vw;
+    color: black;
+}
+
+.page3-center h5{
+    font-size: 0.8vw;
+    background-color: #fff;
+    color: #000;
+    border-radius: 50px;
+    margin-top: 1.5vw;
+    text-transform: uppercase;
+    padding: 10px 20px;
+    font-weight: 700;
+    opacity: 0;
+    transform: translateY(16%);
+    transition: all ease 0.8s;
+}
+
+.page3-center:hover h5{
+    opacity: 1;
+    transform: translateY(0%);
+    
+}
+
+#page3 video {
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    object-fit: cover;
+    transform: scaleX(0.7) scaleY(0);
+    border-radius: 30px;
+    opacity: 0;
+    z-index: 999999;
+
+}
+
+#page4{
+    height: 100vh;
+    width: 100%;
+    position: relative;
+    padding: 0vw 10.5vw;
+    display: flex;
+    align-items: center;
+    padding-top: 3vw;
+    justify-content: space-between;
+   
+
+}
+
+#page4-left{
+    height: 60%;
+    width: 40%;
+    /* background-color: #333; */
+    
+  
+}
+
+#page4-right{
+    height: 60%;
+    width: 50%;
+    /* background-color: #333; */
+  
+
+}
+
+#page4-left h1{
+    font-size: 3vw;
+    font-weight: 700;
+    color: #000;
+
+}
+
+.page4-right-block #page4-title{
+    font-size: 0.8vw;
+    font-weight: 400;
+    color: rgb(144, 145, 147);
+    padding-bottom: 1.5vw;
+}
+
+.page4-right-block p{
+    font-size: 1.3vw;
+    font-weight: 400;
+    color: #000;
+    line-height: 1.8vw;
+  
+
+}
+
+.page4-right-block #p1{
+      padding-bottom: 3vw;
+}
+
+#page5{
+    min-height: 100vh;
+    width: 100%;
+    background-color: white;
+    position: relative;
+    padding-bottom: 13vh;
+}
+
+.section{
+    width: 100%;
+    height: 72vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 13vh 10vw;
+    padding-bottom: 0;
+}
+
+.sec-left{
+    height:100%;
+    width: 25%;
+    /* background-color: #1bc9a9; */
+    border-top: 2px solid #000;
+    padding-top: 3vh;
+}
+
+.sec-left h2{
+    font-size: 2.1vw;
+    font-weight: 500;
+    color: #000;
+}
+
+.sec-left p{
+    color: #000;
+    margin-top: 10vh;
+    font-size: 1.2vw;
+    /* width: 80%; */
+}
+
+.sec-right{
+    height: 100%;
+    width: 70%;
+    background-color: #d0d536;
+    position: relative;
+}
+
+.sec-right img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.sec-right video{
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    top :0;
+    left:0;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity ease 0.1s;
+}
+
+#page6{
+    min-height: 100vh;
+    width: 100%;
+    background-color: #111;
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding: 5vh 10.5vw;
+}
+
+#page6 button{
+    background-color: #0DA34E;
+    padding: 0.9vw 2.5vw;
+    font-weight: 600;
+    font-size: 1vw;
+    border-radius: 50px;
+    border: none;
+    position: sticky;
+    top: 20%;
+
+}
+
+#page6-right{
+    width: 70%;
+}
+
+#page6-right>p{
+    font-size: 2vw;
+
+}
+
+#page6-right>p span{
+    background-color: red;
+    width: 15vw;
+  
+    display: inline-block;
+    
+}
+
+#page6-content{
+    width: 100%;
+    /* background-color: red; */
+    margin-top: 5vh;
+    padding: 5vh 0;
+    /* border-top: 2px solid white; */
+}
+
+#page6-content h1{
+    font-size: 3vw;
+    font-weight: 500;
+}
+
+#page6-content .flex{
+    display: flex;
+    margin-top: 4vh;
+    margin-bottom: 4vh;
+}
+
+#page6-content .flex h4{
+    border-radius: 50px;
+    border: 1px solid #fff;
+    padding: 10px 20px;
+    font-weight: 400;
+    font-size: 0.8vw;
+}
+
+.page6-elem{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    /* background-color: red; */
+    /* padding: 2vh 0; */
+    overflow: hidden;
+    padding-top: 3vh;
+    padding-bottom: 9vh;
+    border-top: 1px solid #333;
+    position: relative;
+
+}
+
+.page6-elem p{
+    width: 55%;
+    font-size: 0.9vw;
+    position: relative;
+    z-index: 8;
+
+}
+
+.page6-elem h3{
+    font-size: 1.5vw;
+    font-weight: 400;
+     position: relative;
+    z-index: 8;
+     transition: all cubic-bezier(0.19, 1, 0.22, 1) 1s;
+}
+
+.page6-elem i{
+    font-size: 1vw;
+     position: relative;
+    z-index: 8;
+     transition: all cubic-bezier(0.19, 1, 0.22, 1) 1s;
+}
+
+.over6{
+    height: 100%;
+    width: 100%;
+    background-color: #222;
+    position:absolute;
+    top: 0;
+    transform: translateY(-100%);
+    opacity: 0;
+    /* display: none; */
+    transition: all cubic-bezier(0.19, 1, 0.22, 1) 1s;
+}
+
+.page6-elem:hover h3{
+    padding-left: 1vw;
+   
+}
+
+.page6-elem:hover i{
+    padding-right: 1vw;
+   
+}
+
+.page6-elem:hover .over6{
+    transform: translateY(0);
+    /* display: initial; */
+    opacity: 1;
+    
+   
+}
+
+.page6-elem:hover{
+    border-top: 1px solid #fff;
+}
+
+
+
+summary::marker{
+    content: "";
+}
+
+.uiux{
+    border-top: 1px solid #333;
+    padding: 3vh 0;
+}
+
+.product{
+    border-top: 1px solid #333;
+     padding: 3vh 0;
+}
+
+.block{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.block i{
+    font-size: 1.5vw;
+}
+
+#page7{
+    min-height: 100vh;
+    width: 100%;
+    background-color:#fff;
+    padding : 5vw 10vw ;
+}
+#page7>h1{
+    font-size: 5.5vw;
+    color: #111;
+    /* background-color: red; */
+    padding-left: 22vw;
+    padding-right: 5vw;
+    line-height: 5.8vw;
+    padding-bottom: 10vh;
+    border-bottom: 1px solid #dadada;
+}
+
+#page7-content{
+    /* background-color: red; */
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding: 8vh 0 ;
+}
+
+#page7-content #right7{
+    width: 72%;
+}
+
+#page7-content #right7 p{
+    font-size: 1.5vw;
+    color: #111;
+    margin-bottom: 5vh;
+    width: 80%;
+}
+
+#blue-btn{
+    background-color: #4f5bff;
+    width: 15vw;
+    height: 3.5vw;
+    border-radius: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#blue-btn h4{
+    position :absolute;
+    text-transform: uppercase;
+    font-weight: 600;
+    font-size: 0.85vw;
+}
+
+#blue-btn h4 i{
+    font-size: 1vw;
+    font-weight: 100;
+    margin-left: 0.5vw;
+}
+
+#page7-bottom{
+    height: 44vh;
+    width: 100%;
+    /* background-color: red; */
+    border-top: 1px solid #dadada;
+
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    /* background-color: rgb(42, 68, 68); */
+    /* color: #111; */
+}
+
+#btm7-part1{
+    border-right: 1px solid #dadada;
+    width: 30%;
+    /* background-color: red; */
+    height: 100%;
+}
+#btm7-part2{
+    border-right: 1px solid #dadada;
+    width: 32%;
+    /* background-color: red; */
+    height: 100%;
+}
+
+#btm7-part3{
+    border-right: 1px solid #dadada;
+    width: 15%;
+    /* background-color: red; */
+    height: 100%;
+}
+
+#btm7-part4{
+    border-right: 1px solid #dadada;
+    width: 15%;
+    /* background-color: red; */
+    height: 100%;
+}
+
+#btm7-part5{
+    /* border-right: 1px solid #dadada; */
+    width: 15%;
+    /* background-color: red; */
+    height: 100%;
+}
+
+.btm7-parts{
+    padding: 3vh 1vw;
+}
+
+.btm7-parts h5{
+     color: #111;
+     font-size: 0.9vw;
+     font-weight: 500;
+     margin-bottom: 4vh;
+}
+
+.btm7-parts h4{
+    background-color: #111;
+    width: 75%;
+    padding: 5px 10px;
+    border-radius: 50px;
+    margin-bottom: 0.3vh ;
+    font-size: 0.85vw;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+}
+
+.btm7-parts h4 span{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.5vw;
+    height: 1.5vw;
+    background-color: #333;
+    padding: 0.5vw;
+    border-radius: 50%;
+    margin-right: 0.7vw;
+}
+
+#btm7-part2 h4:nth-child(2){
+    transform: translateX(0);
+}
+
+#btm7-part2 h4:nth-child(3){
+    transform: translateX(10%);
+}
+
+#btm7-part2 h4:nth-child(4){
+    transform: translateX(20%);
+}
+
+#btm7-part2 h4:nth-child(5){
+    transform: translateX(30%);
+}
+
+#btm7-part2 h4:nth-child(6){
+    transform: translateX(40%);
+}
+
+#btm7-part2 h4:nth-child(7){
+    transform: translateX(50%);
+}
+
+
+
+#page8{
+    height: 100vh;
     background-color: #111;
 }
 
